@@ -1,4 +1,4 @@
-# Usefull links
+# Useful links
 
 ## Source code
 * [Freebox SAS FLOSS sources](https://floss.freebox.fr)
