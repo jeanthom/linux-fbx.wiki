@@ -18,4 +18,5 @@ make ARCH=arm CROSS_COMPILE=arm-linux-gnueabi- nconfig
 
 ```
 make ARCH=arm CROSS_COMPILE=arm-linux-gnueabi- -j8
+mkimage -A arm -O linux -T kernel -C none -a 0x00008000 -e 0x00008000 -n Linux -d arch/arm/boot/zImage uImage
 ```
